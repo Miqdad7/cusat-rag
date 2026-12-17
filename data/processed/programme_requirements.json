@@ -1,0 +1,57 @@
+[
+    {
+        "programme": "MA/MSc other than Faculty of Science",
+        "duration_semesters": 4,
+        "minimum_total_credits": 72,
+        "applies_from": 2021,
+        "filename": "pg_regulations_2021.pdf",
+        "page_number": 5,
+        "clause": "6.4",
+        "extraction_method": "manual_reconstruction",
+        "source_verified": true
+    },
+    {
+        "programme": "MSc from Faculty of Science",
+        "duration_semesters": 4,
+        "minimum_total_credits": 80,
+        "applies_from": 2021,
+        "filename": "pg_regulations_2021.pdf",
+        "page_number": 5,
+        "clause": "6.4",
+        "extraction_method": "manual_reconstruction",
+        "source_verified": true
+    },
+    {
+        "programme": "MBA Full Time",
+        "duration_semesters": 4,
+        "minimum_total_credits": 102,
+        "applies_from": 2021,
+        "filename": "pg_regulations_2021.pdf",
+        "page_number": 5,
+        "clause": "6.4",
+        "extraction_method": "manual_reconstruction",
+        "source_verified": true
+    },
+    {
+        "programme": "MBA Part Time",
+        "duration_semesters": 6,
+        "minimum_total_credits": 102,
+        "applies_from": 2021,
+        "filename": "pg_regulations_2021.pdf",
+        "page_number": 5,
+        "clause": "6.4",
+        "extraction_method": "manual_reconstruction",
+        "source_verified": true
+    },
+    {
+        "programme": "MCA",
+        "duration_semesters": 4,
+        "minimum_total_credits": 72,
+        "applies_from": 2021,
+        "filename": "pg_regulations_2021.pdf",
+        "page_number": 5,
+        "clause": "6.4",
+        "extraction_method": "manual_reconstruction",
+        "source_verified": true
+    }
+]

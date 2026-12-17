@@ -1,0 +1,42 @@
+[
+    {
+        "issue_id": "Q001",
+        "filename": "msc_computer_science_regulations_2024.pdf",
+        "page_number": 9,
+        "issue_type": "course_code",
+        "description": "Social Network Analysis has course code 23-344-315 instead of the usual four-digit final section.",
+        "status": "pending_verification"
+    },
+    {
+        "issue_id": "Q002",
+        "filename": "msc_cs_ai_syllabus_regulations_amendment_2025.pdf",
+        "page_number": [3, 4],
+        "issue_type": "inconsistent_naming",
+        "description": "Interdisciplinary elective is named Elective V-IE in the curriculum and Elective IV-IE in the elective list.",
+        "status": "pending_verification"
+    },
+    {
+        "issue_id": "Q003",
+        "filename": "pg_regulations_2021.pdf",
+        "page_number": 3,
+        "issue_type": "ocr_word_segmentation",
+        "description": "Multiple words are joined together.",
+        "status": "pending_correction"
+    },
+    {
+        "issue_id": "Q004",
+        "filename": "pg_regulations_2021.pdf",
+        "page_number": 8,
+        "issue_type": "ocr_formula_error",
+        "description": "GPA formula is corrupted during OCR.",
+        "status": "pending_correction"
+    },
+    {
+        "issue_id": "Q005",
+        "filename": "pg_regulations_2021.pdf",
+        "page_number": 8,
+        "issue_type": "grading_table",
+        "description": "Possible missing grade information during OCR extraction.",
+        "status": "pending_verification"
+    }
+]

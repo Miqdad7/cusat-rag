@@ -1,0 +1,110 @@
+[
+    {
+        "minimum_marks": 90,
+        "maximum_marks": 100,
+        "grade": "S",
+        "description": "Outstanding",
+        "grade_weightage": 10,
+        "applicable_programmes": [
+            "MA",
+            "MSc",
+            "MBA",
+            "MCA"
+        ],
+        "applies_from": 2021,
+        "filename": "pg_regulations_2021.pdf",
+        "page_number": 8,
+        "extraction_method": "manual_reconstruction",
+        "source_verified": true
+    },
+    {
+        "minimum_marks": 80,
+        "maximum_marks": 89,
+        "grade": "A",
+        "description": "Excellent",
+        "grade_weightage": 9,
+        "applicable_programmes": [
+            "MA",
+            "MSc",
+            "MBA",
+            "MCA"
+        ],
+        "applies_from": 2021,
+        "filename": "pg_regulations_2021.pdf",
+        "page_number": 8,
+        "extraction_method": "manual_reconstruction",
+        "source_verified": true
+    },
+    {
+        "minimum_marks": 70,
+        "maximum_marks": 79,
+        "grade": "B",
+        "description": "Very good",
+        "grade_weightage": 8,
+        "applicable_programmes": [
+            "MA",
+            "MSc",
+            "MBA",
+            "MCA"
+        ],
+        "applies_from": 2021,
+        "filename": "pg_regulations_2021.pdf",
+        "page_number": 8,
+        "extraction_method": "manual_reconstruction",
+        "source_verified": true
+    },
+    {
+        "minimum_marks": 60,
+        "maximum_marks": 69,
+        "grade": "C",
+        "description": "Good",
+        "grade_weightage": 7,
+        "applicable_programmes": [
+            "MA",
+            "MSc",
+            "MBA",
+            "MCA"
+        ],
+        "applies_from": 2021,
+        "filename": "pg_regulations_2021.pdf",
+        "page_number": 8,
+        "extraction_method": "manual_reconstruction",
+        "source_verified": true
+    },
+    {
+        "minimum_marks": 50,
+        "maximum_marks": 59,
+        "grade": "D",
+        "description": "Satisfactory",
+        "grade_weightage": 6,
+        "applicable_programmes": [
+            "MA",
+            "MSc",
+            "MBA",
+            "MCA"
+        ],
+        "applies_from": 2021,
+        "filename": "pg_regulations_2021.pdf",
+        "page_number": 8,
+        "extraction_method": "manual_reconstruction",
+        "source_verified": true
+    },
+    {
+        "minimum_marks": 0,
+        "maximum_marks": 49,
+        "grade": "F",
+        "description": "Failed",
+        "grade_weightage": 0,
+        "applicable_programmes": [
+            "MA",
+            "MSc",
+            "MBA",
+            "MCA"
+        ],
+        "applies_from": 2021,
+        "filename": "pg_regulations_2021.pdf",
+        "page_number": 8,
+        "extraction_method": "manual_reconstruction",
+        "source_verified": true
+    }
+]
